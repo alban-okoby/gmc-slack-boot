@@ -1,5 +1,9 @@
 # gmc-slack-boot
 
+
+https://github.com/user-attachments/assets/8ca3a717-5986-424c-b828-56d6a7a33954
+
+
 A Slack bot built with [Bolt for JavaScript](https://slack.dev/bolt-js/tutorial/getting-started) that logs channel messages and responds to a `/hello` command.
 
 ## 1. Create the Slack app
